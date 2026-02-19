@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Place Order{% endblock %}
+
+{% block content %}
+<h3>Place Order</h3>
+
+<form method="POST">
+    Customer Name:
+    <input type="text" name="customer"><br><br>
+
+    Select Product:
+    <select name="product">
+        {% for item in products %}
+            <option value="{{ item }}">{{ item }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <button type="submit">Submit Order</button>
+</form>
+{% endblock %}

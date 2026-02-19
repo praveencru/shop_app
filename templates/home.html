@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h3>Available Products</h3>
+
+<ul>
+    {% for item in products %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

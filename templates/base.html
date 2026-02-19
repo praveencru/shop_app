@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>Simple Shop System</h2>
+    <a href="/">Home</a> |
+    <a href="/order">Place Order</a> |
+    <a href="/orders">View Orders</a>
+    <hr>
+
+    {% block content %}{% endblock %}
+
+</body>
+</html>
